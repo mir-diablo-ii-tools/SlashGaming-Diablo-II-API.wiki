@@ -1,0 +1,1 @@
+Welcome to the SlashGaming-Diablo-II-API wiki!
