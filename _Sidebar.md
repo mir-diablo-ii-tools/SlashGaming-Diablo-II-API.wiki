@@ -4,4 +4,4 @@
 - Constants
 - Functions
 - Structs
-- Variables
+- [Variables](Variables)
