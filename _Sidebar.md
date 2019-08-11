@@ -1,7 +1,7 @@
 ## Contributing
 
 ## Definitions
-- Constants
-- Functions
-- Structs
+- [Constants](Constants)
+- [Functions](Functions)
+- [Structs](Structs)
 - [Variables](Variables)
