@@ -5,10 +5,10 @@ In all versions of the game, `Cel` is defined as the following:
 ```C
 struct Cel {
   undefined4 unknown_0x00;
-  int width;
-  int height;
-  int offset_x;
-  int offset_y;
+  int32_t width;
+  int32_t height;
+  int32_t offset_x;
+  int32_t offset_y;
 };
 ```
 
