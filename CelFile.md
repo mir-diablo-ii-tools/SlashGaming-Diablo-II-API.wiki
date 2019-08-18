@@ -5,7 +5,7 @@ In all versions of the game, `CelFile` is defined as the following:
 ```C
 struct CelFile {
   uint32_t version;
-  undefined4 unknown_0x04[0x10 - 0x04];
+  undefined unknown_0x04[0x10 - 0x04];
   uint32_t num_directions;
   uint32_t num_frames;
   Cel cels[VARIABLE_SIZE];
