@@ -1,3 +1,3 @@
 ## Struct Definitions
-[Cel](Cel)
-[CelFile](CelFile)
+- [Cel](Cel)
+- [CelFile](CelFile)
